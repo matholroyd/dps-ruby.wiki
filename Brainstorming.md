@@ -52,9 +52,6 @@
 
     Response
     {
-      transaction: {
-        
-      },
       endpoint: {
         type: 'paypal',
         url: 'XXXXX',
